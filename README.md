@@ -12,7 +12,7 @@ A C/C++ compatible header file that makes bitwise operations simpler.
 ## Architecture
 
 - **`bitpack.h`** — This is the header file. It contains all the functions for bitwise operations. Functions use `static inline` + `<stdint.h>` for minimal overhead and to avoid linker collisions.
-- **`test.cpp`** — This is the test file. It contains examples of how each function is called and used. ``assert()`` and ``printing`` live here because I wanted the user to have versatility in the way they use the header functions. Instead of hard coding ``printing`` or ``assert()``, I decided to let the user decide in their source file whether or not they want to include those dependencies. This ensures that the header stays depedency-free and can be used across all sorts of applications.
+- **`test.cpp`** — This is the test file. It contains examples of how each function is called and used. ``assert()`` and ``printing`` live here because I wanted the user to have versatility in the way they use the header functions. Instead of hard coding ``printing`` or ``assert()``, I decided to let the user decide in their source file whether or not they want to include those dependencies. This ensures that the header stays dependency-free and can be used across all sorts of applications.
 
 ## Functions
 
