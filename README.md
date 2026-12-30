@@ -34,7 +34,7 @@ A C/C++ compatible header file that makes bitwise operations simpler.
 ## Usage
 
 ```cpp
-#include <cstdint.h>
+#include <cstdint>
 #include "bitpack.h"
 #include <iostream>
 #include <cassert>
